@@ -1,0 +1,23 @@
+{
+  "title": "Combined AES S-Box / Inverse S-Box (aes-sbox-sel) Boolean Circuits: 4D Pareto Frontier (AD=5, GD=19, 148g, 181g@A40/AD6/GD23)",
+  "upload_type": "software",
+  "description": "<p>22 exhaustively verified (512/512 inputs), zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR, XNOR} for the FIPS 197 combined AES S-box / Inverse S-box (aes-sbox-sel). Strictly improves the NIST Circuit Complexity Project (Nov 7, 2026) aes-sbox-sel Pareto frontier across all four axes: strict 4D dominance at A=40/AD=6/GD=23 (181g vs 184g) and 163g at A=40/AD=6; first explicit AD=5 tier (A=43, 187g down to GD=20); new minimum total gate count 148g (at A=41/AD=6 and A=40/AD=9 vs 151g); A=36 down to 170g (AD=7), 180g (AD=6), and GD=21 (AD=6, vs GD=26); and new minimum gate depth GD=19 (209g, A=56 vs GD=20).</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "AES",
+    "S-box",
+    "aes-sbox-sel",
+    "Boolean circuit",
+    "multiplicative complexity",
+    "AND-depth",
+    "NIST Circuits",
+    "MPC",
+    "FHE"
+  ],
+  "version": "1.0.0"
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these combined AES S-box/InvSbox circuits, please cite this release."
+title: "Combined AES S-Box / Inverse S-Box (aes-sbox-sel) Boolean Circuits: 4D Pareto Frontier"
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/aes-sbox-sel-boolean-circuits"
